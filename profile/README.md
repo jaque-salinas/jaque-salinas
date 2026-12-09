@@ -12,7 +12,7 @@
 
 Hola, soy **Jaqui Salinas** — Jaqueline Salinas Zarate, de Puebla, México. Mujer segura, elegante y con propósito, y eso es lo que pongo en todo lo que hago.
 
-Soy **terapeuta**: acompaño a personas, parejas y familias a sanar, conocerse y crecer, con escucha, claridad y sin juicios. Soy **asesora de seguros**: cuido lo que más quieres — tu auto, tu retiro, tus gastos médicos, tu vida y el futuro de tus hijos — con asesoría personal y honesta. Soy **modelo**: presencia, actitud y marca personal frente a la cámara y en pasarela. Y corro: fundé el **Jaqui Running Club**, donde cada mes corremos una 5K juntas, para todos los niveles.
+Soy **terapeuta**: acompaño a personas, parejas y familias a sanar, conocerse y crecer, con escucha, claridad y sin juicios. Soy **asesora de seguros**: cuido lo que más quieres — tu auto, tu retiro, tus gastos médicos, tu vida y el futuro de tus hijos — con asesoría personal y honesta. Soy **modelo**: presencia, actitud y marca personal frente a la cámara y en pasarela. Y corro: fundé **Conecta Run**, donde cada mes corremos una 5K juntas, para todos los niveles.
 
 Si buscas a alguien que te escuche, te proteja y te inspire a moverte, estás en el lugar correcto. Escríbeme por WhatsApp y platicamos — yo te atiendo personalmente.
 
@@ -26,7 +26,7 @@ Si buscas a alguien que te escuche, te proteja y te inspire a moverte, estás en
   <a href="https://jaque-salinas.github.io/jaquisalinasseguros"><img src="https://img.shields.io/badge/Seguros-ff2d95?style=for-the-badge&logoColor=white" alt="Seguros" /></a>
   <a href="https://jaque-salinas.github.io/jaquisalinasmodelos"><img src="https://img.shields.io/badge/Modelos-d98a9e?style=for-the-badge&logoColor=white" alt="Modelos" /></a>
   <a href="https://jaque-salinas.github.io/jaquisalinasof"><img src="https://img.shields.io/badge/OnlyFans-00AFF0?style=for-the-badge&logoColor=white" alt="OnlyFans" /></a>
-  <a href="https://jaque-salinas.github.io/jaquirunningclub"><img src="https://img.shields.io/badge/Running%205K-E4007C?style=for-the-badge&logoColor=black" alt="Running Club" /></a>
+  <a href="https://jaque-salinas.github.io/conectarun"><img src="https://img.shields.io/badge/Running%205K-E4007C?style=for-the-badge&logoColor=black" alt="Running Club" /></a>
   <a href="https://jaque-salinas.github.io/jaquisalinas-personal/"><img src="https://img.shields.io/badge/Personal-0fb5a8?style=for-the-badge&logoColor=black" alt="Página personal" /></a>
   <a href="https://jaque-salinas.github.io/"><img src="https://img.shields.io/badge/Hub-jaque--salinas.github.io-0a0a14?style=for-the-badge&logoColor=00f0ff" alt="Hub" /></a>
 </p>
@@ -86,8 +86,8 @@ Modelaje y marketing en movimiento: sesiones de foto, pasarela y editorial, con 
 #### 🔥 Jaqui Salinas — OnlyFans
 Contenido exclusivo 18+, con elegancia y seguridad — https://jaque-salinas.github.io/jaquisalinasof
 
-#### 🏃‍♀️ Jaqui Running Club
-Carreras 5K cada mes en Puebla, para todos los niveles: corre, trota o camina. Y la Santa 5K navideña, vestidas de Santa. Día, horario y punto de encuentro por confirmar por WhatsApp — https://jaque-salinas.github.io/jaquirunningclub
+#### 🏃‍♀️ Conecta Run
+Carreras 5K cada mes en Puebla, para todos los niveles: corre, trota o camina. Y la Santa 5K navideña, vestidas de Santa. Día, horario y punto de encuentro por confirmar por WhatsApp — https://jaque-salinas.github.io/conectarun
 
 #### ✨ Jaqui Salinas — Página personal
 Mi página personal, con mis cinco mundos: Terapeuta, Seguros, Modelos, Running 5K y OnlyFans 18+ — https://jaque-salinas.github.io/jaquisalinas-personal/
